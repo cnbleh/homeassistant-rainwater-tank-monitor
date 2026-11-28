@@ -524,11 +524,10 @@ The v1 config had `utility_meter` daily meters on top of `sensor.tank_inflow_rat
 
 ## Acknowledgements
 
-Big shoutout to [Lars Klint](https://www.youtube.com/watch?v=N90C9Xge8Z4) for the inspiration and a great video that kicked this project off. Worth a watch if you're getting into water tank monitoring.
+Big shoutout to **Lars Klint** for the inspiration and a great video that kicked this project off: [Monitoring water tank level with Shelly Uni & pressure sensor](https://www.youtube.com/watch?v=N90C9Xge8Z4). Worth a watch if you're getting into water tank monitoring.
 
-## Acknowledgements
-
-Big shoutout to [Lars Klint](https://www.youtube.com/watch?v=N90C9Xge8Z4) for the inspiration and a great video that kicked this project off. Worth a watch if you're getting into water tank monitoring.
+- GitHub: [@lklint](https://github.com/lklint) (more Home Assistant goodies, like his [Shelly Wall Display dashboards](https://github.com/lklint/shelly-wall-display-x2i))
+- YouTube: [@LarsKlintTech](https://www.youtube.com/@LarsKlintTech)
 
 ## Contributing
 

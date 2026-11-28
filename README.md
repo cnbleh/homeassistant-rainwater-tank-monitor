@@ -4,7 +4,6 @@ Monitor a rainwater tank's water level using a hydrostatic pressure sensor, a Sh
 
 ![Status](https://img.shields.io/badge/status-working-brightgreen)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.10%2B-blue)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 > **Updated November 2026 (v2).** If you used the original config, see [Upgrading from v1](#upgrading-from-v1). The old inflow/outflow sensors could count phantom water after restarts and miss slow fills.
 
@@ -530,10 +529,6 @@ Big shoutout to [Lars Klint](https://www.youtube.com/watch?v=N90C9Xge8Z4) for th
 ## Acknowledgements
 
 Big shoutout to [Lars Klint](https://www.youtube.com/watch?v=N90C9Xge8Z4) for the inspiration and a great video that kicked this project off. Worth a watch if you're getting into water tank monitoring.
-
-## License
-
-MIT
 
 ## Contributing
 
